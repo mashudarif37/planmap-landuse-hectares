@@ -1,0 +1,20 @@
+{
+  "name": "planmap-landuse-hectares",
+  "version": "1.0.0",
+  "description": "Summarize mapped hectares by land use.",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "planmap-landuse-hectares": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
