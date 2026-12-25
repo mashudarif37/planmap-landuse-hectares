@@ -4,10 +4,8 @@ Summarize mapped hectares by land use. Requires Node.js 18+.
 
 ## Install from GitHub
 
-Replace `OWNER` with the GitHub account hosting this repository.
-
 ```sh
-npm install --global github:OWNER/planmap-landuse-hectares
+npm install --global github:mashudarif37/planmap-landuse-hectares
 ```
 
 ## Use with QGIS
