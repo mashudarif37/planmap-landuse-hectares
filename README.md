@@ -2,6 +2,14 @@
 
 Summarize mapped hectares by land use. Requires Node.js 18+.
 
+## How it works
+
+```text
+Parcel areas in m²  →  group by land use  →  total hectares in CSV
+```
+
+![Two housing parcels of 5,000 and 10,000 m² total 1.5 hectares.](docs/example.png)
+
 ## Install from GitHub
 
 ```sh
